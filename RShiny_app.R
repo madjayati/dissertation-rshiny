@@ -9,10 +9,10 @@ library(lubridate)
 library(zoo)
 
 # Yield curve model
-source("Yield function.R")
+source("yield_curve_function.R")
 
 # GARCH model
-source("GARCH volatility modelling functions.R")
+source("garch_volatility_model.R")
 
 # Volatility model
 source("get volatility.R")
